@@ -80,40 +80,12 @@ Before running the app, make sure you have:
    npm run ios
    ```
 
-## 🔧 Configuration
-
-### API Key Setup
-
-The app uses OpenWeatherMap API. The current API key is included for demo purposes, but for production use:
-
-1. Get your free API key from [OpenWeatherMap](https://openweathermap.org/api)
-2. Open `src/weatherService.ts`
-3. Replace the `API_KEY` value with your key:
-   ```typescript
-   const API_KEY = 'your_api_key_here';
-   ```
-
 ## 📱 How to Use
 
 1. **Launch the app** on your device/emulator
 2. **Enter a city name** in the search bar
 3. **Tap the search button** to get weather data
-4. **View weather details** including:
-   - Current temperature
-   - Weather description
-   - Humidity percentage
-   - Wind speed
-   - "Feels like" temperature
-
-### Weather Conditions
-
-The app dynamically changes its appearance based on weather:
-
-- ☀️ **Clear/Sunny**: Warm orange gradient
-- ☁️ **Cloudy**: Cool blue gradient
-- 🌧️ **Rainy**: Dark gray gradient
-- ❄️ **Snowy**: Light blue to white gradient
-- 🌫️ **Other**: Purple gradient
+4. **View weather details**
 
 ## 🛠️ Development
 
@@ -136,56 +108,3 @@ MPCWeatherApp/
 - `npm run android` - Run on Android
 - `npm run ios` - Run on iOS
 - `npm run lint` - Run ESLint
-
-### Hot Reloading
-
-When you make changes to the code:
-
-- The app automatically reloads with your changes
-- For manual reload:
-  - **Android**: Press `R` twice or `Ctrl+M` → Reload
-  - **iOS**: Press `R` in simulator
-
-## 🔍 Troubleshooting
-
-### Common Issues
-
-**App won't start:**
-
-- Ensure Node.js version 20+ is installed
-- Run `npm install` to install dependencies
-- For iOS: Run `pod install` in the ios folder
-
-**Network errors:**
-
-- Check your internet connection
-- Verify the API key is valid
-- The app includes an API key test feature
-
-**Build errors:**
-
-- Clean and rebuild: `npx react-native clean`
-- For Android: Clean in Android Studio
-- For iOS: Clean build folder in Xcode
-
-### Getting Help
-
-- [React Native Troubleshooting](https://reactnative.dev/docs/troubleshooting)
-- [OpenWeatherMap API Documentation](https://openweathermap.org/api)
-- Check the [React Native Environment Setup](https://reactnative.dev/docs/set-up-your-environment)
-
-## 📄 Technical Details
-
-- **React Native**: 0.81.1
-- **TypeScript**: Latest
-- **API**: OpenWeatherMap Current Weather API
-- **HTTP Client**: Axios
-- **Styling**: React Native StyleSheet with glassmorphism effects
-
-## 🤝 Contributing
-
-Feel free to submit issues and pull requests to improve the app!
-
-## 📜 License
-
-This project is open source and available under the MIT License.
