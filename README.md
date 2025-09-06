@@ -1,97 +1,191 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🌤️ MPCWeatherApp
 
-# Getting Started
+A beautiful, modern weather app built with React Native and TypeScript. Features a glassmorphism design with dynamic backgrounds that change based on weather conditions.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## ✨ Features
 
-## Step 1: Start Metro
+- 🎨 **Beautiful UI**: Modern glassmorphism design with animated backgrounds
+- 🌈 **Dynamic Themes**: Background colors change based on weather conditions
+- 🔍 **City Search**: Search for weather in any city worldwide
+- 📱 **Cross-Platform**: Works on both iOS and Android
+- 📊 **Detailed Weather Info**: Temperature, humidity, wind speed, and "feels like" temperature
+- ⚡ **Real-time Data**: Powered by OpenWeatherMap API
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 📱 Screenshots
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+The app displays:
 
-```sh
-# Using npm
-npm start
+- Current temperature and weather conditions
+- Beautiful weather icons
+- Humidity and wind speed
+- "Feels like" temperature
+- Dynamic background gradients based on weather
 
-# OR using Yarn
-yarn start
+## 🚀 Quick Start
+
+### Prerequisites
+
+Before running the app, make sure you have:
+
+1. **Node.js** (version 20 or higher)
+2. **React Native development environment** set up:
+   - For **Android**: Android Studio with Android SDK
+   - For **iOS**: Xcode (macOS only)
+3. **A physical device or emulator/simulator**
+
+> 📖 **Need help with setup?** Follow the [React Native Environment Setup Guide](https://reactnative.dev/docs/set-up-your-environment)
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <your-repo-url>
+   cd MPCWeatherApp
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **iOS additional setup** (macOS only)
+   ```bash
+   # Install CocoaPods dependencies
+   cd ios
+   pod install
+   cd ..
+   ```
+
+### Running the App
+
+1. **Start Metro bundler**
+
+   ```bash
+   npm start
+   ```
+
+2. **Run on your platform** (open a new terminal)
+
+   **For Android:**
+
+   ```bash
+   npm run android
+   ```
+
+   **For iOS:**
+
+   ```bash
+   npm run ios
+   ```
+
+## 🔧 Configuration
+
+### API Key Setup
+
+The app uses OpenWeatherMap API. The current API key is included for demo purposes, but for production use:
+
+1. Get your free API key from [OpenWeatherMap](https://openweathermap.org/api)
+2. Open `src/weatherService.ts`
+3. Replace the `API_KEY` value with your key:
+   ```typescript
+   const API_KEY = 'your_api_key_here';
+   ```
+
+## 📱 How to Use
+
+1. **Launch the app** on your device/emulator
+2. **Enter a city name** in the search bar
+3. **Tap the search button** to get weather data
+4. **View weather details** including:
+   - Current temperature
+   - Weather description
+   - Humidity percentage
+   - Wind speed
+   - "Feels like" temperature
+
+### Weather Conditions
+
+The app dynamically changes its appearance based on weather:
+
+- ☀️ **Clear/Sunny**: Warm orange gradient
+- ☁️ **Cloudy**: Cool blue gradient
+- 🌧️ **Rainy**: Dark gray gradient
+- ❄️ **Snowy**: Light blue to white gradient
+- 🌫️ **Other**: Purple gradient
+
+## 🛠️ Development
+
+### Project Structure
+
+```
+MPCWeatherApp/
+├── src/
+│   ├── SearchBar.tsx      # Search input component
+│   ├── WeatherDisplay.tsx # Weather information display
+│   ├── Loading.tsx        # Loading animation
+│   └── weatherService.ts  # API service functions
+├── App.tsx               # Main app component
+└── package.json          # Dependencies and scripts
 ```
 
-## Step 2: Build and run your app
+### Available Scripts
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+- `npm start` - Start Metro bundler
+- `npm run android` - Run on Android
+- `npm run ios` - Run on iOS
+- `npm run lint` - Run ESLint
 
-### Android
+### Hot Reloading
 
-```sh
-# Using npm
-npm run android
+When you make changes to the code:
 
-# OR using Yarn
-yarn android
-```
+- The app automatically reloads with your changes
+- For manual reload:
+  - **Android**: Press `R` twice or `Ctrl+M` → Reload
+  - **iOS**: Press `R` in simulator
 
-### iOS
+## 🔍 Troubleshooting
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+### Common Issues
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+**App won't start:**
 
-```sh
-bundle install
-```
+- Ensure Node.js version 20+ is installed
+- Run `npm install` to install dependencies
+- For iOS: Run `pod install` in the ios folder
 
-Then, and every time you update your native dependencies, run:
+**Network errors:**
 
-```sh
-bundle exec pod install
-```
+- Check your internet connection
+- Verify the API key is valid
+- The app includes an API key test feature
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+**Build errors:**
 
-```sh
-# Using npm
-npm run ios
+- Clean and rebuild: `npx react-native clean`
+- For Android: Clean in Android Studio
+- For iOS: Clean build folder in Xcode
 
-# OR using Yarn
-yarn ios
-```
+### Getting Help
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+- [React Native Troubleshooting](https://reactnative.dev/docs/troubleshooting)
+- [OpenWeatherMap API Documentation](https://openweathermap.org/api)
+- Check the [React Native Environment Setup](https://reactnative.dev/docs/set-up-your-environment)
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+## 📄 Technical Details
 
-## Step 3: Modify your app
+- **React Native**: 0.81.1
+- **TypeScript**: Latest
+- **API**: OpenWeatherMap Current Weather API
+- **HTTP Client**: Axios
+- **Styling**: React Native StyleSheet with glassmorphism effects
 
-Now that you have successfully run the app, let's make changes!
+## 🤝 Contributing
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+Feel free to submit issues and pull requests to improve the app!
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+## 📜 License
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+This project is open source and available under the MIT License.
