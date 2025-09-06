@@ -29,7 +29,8 @@
     "@types/react": "^19.1.0",
     "eslint": "^8.19.0",
     "prettier": "2.8.8",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "react-native-dotenv": "^3.4.9"
   },
   "engines": {
     "node": ">=20"

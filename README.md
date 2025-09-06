@@ -80,6 +80,19 @@ Before running the app, make sure you have:
    npm run ios
    ```
 
+## 🔧 Configuration
+
+### API Key Setup
+
+The app uses OpenWeatherMap API. The current API key is included for demo purposes, but for production use:
+
+1. Get your free API key from [OpenWeatherMap](https://openweathermap.org/api)
+2. Open `src/weatherService.ts`
+3. Replace the `API_KEY` value with your key:
+   ```typescript
+   const API_KEY = 'your_api_key_here';
+   ```
+
 ## 📱 How to Use
 
 1. **Launch the app** on your device/emulator

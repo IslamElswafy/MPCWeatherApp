@@ -1,7 +1,8 @@
+import { OPENWEATHERMAP_API_KEY } from '@env';
 import axios from 'axios';
 
 // OpenWeatherMap API configuration
-const API_KEY = '716b0851593835a5a0e4eeca6c7be42f'; // Replace with your actual OpenWeatherMap API key
+const API_KEY = OPENWEATHERMAP_API_KEY; // Fallback API key
 const ONE_CALL_API_URL = 'https://api.openweathermap.org/data/3.0/onecall';
 const OLD_WEATHER_API_URL = 'https://api.openweathermap.org/data/2.5/weather';
 const GEOCODING_API_URL = 'https://api.openweathermap.org/geo/1.0/direct';
